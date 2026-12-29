@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffd6e7">
+<title>Feliz cumpleaños, Mi princesita ♡</title>
+<link rel="stylesheet" href="css/estilos.css?v=2">
+</head>
+<body class="bloqueado">
+<canvas id="fx"></canvas>
+
+<section id="puerta">
+  <div class="p-caja">
+    <svg class="corona" viewBox="0 0 120 80" aria-hidden="true"><defs><linearGradient id="oro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#e8b24f"/></linearGradient></defs><path d="M10 70 L18 22 L42 46 L60 10 L78 46 L102 22 L110 70 Z" fill="url(#oro)" stroke="#c58a35" stroke-width="2" stroke-linejoin="round"/><rect x="10" y="66" width="100" height="10" rx="4" fill="#e8b24f" stroke="#c58a35" stroke-width="2"/><circle cx="18" cy="20" r="6" fill="#ff7aa8"/><circle cx="60" cy="8" r="6" fill="#ff7aa8"/><circle cx="102" cy="20" r="6" fill="#ff7aa8"/></svg>
+    <h1 class="script">El cuento de la princesita que cumple 22 añitos</h1>
+    <p class="p-sub">Solo la princesa puede abrir este libro 💗</p>
+    <form id="form-clave" autocomplete="off">
+      <input id="clave" type="password" inputmode="numeric" aria-label="Clave">
+      <button class="btn" id="btn-entrar" type="submit">Abrir el libro</button>
+      <small id="msg"></small>
+    </form>
+  </div>
+</section>
+
+<button id="btn-musica" class="flota oculto" aria-label="Música">♪</button>
+
+<div id="libro-wrap" class="oculto">
+  <main id="libro">
+
+    <!-- 1 PORTADA -->
+    <section class="hoja" data-n="Portada">
+      <div class="dos portada">
+        <div class="col-txt">
+          <p class="mini">Feliz cumpleaños mi amorcito 💗</p>
+          <h1 class="script gigante">Mi princesita</h1>
+          <p class="lead">Pasa las páginas con las flechas o deslizando.</p>
+          <button class="btn" data-ir="1">Empezar el cuento →</button>
+        </div>
+        <div class="col-img"><div class="marco"><img id="p-img" alt=""><div class="n22">22</div></div></div>
+      </div>
+      <svg class="castillo" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#ffc2da"><rect x="60" y="70" width="90" height="90"/><polygon points="50,70 105,20 160,70"/><rect x="250" y="40" width="110" height="120"/><polygon points="240,40 305,-10 370,40"/><rect x="470" y="90" width="260" height="70"/><rect x="560" y="30" width="80" height="130"/><polygon points="550,30 600,-20 650,30"/><rect x="840" y="40" width="110" height="120"/><polygon points="830,40 895,-10 960,40"/><rect x="1050" y="70" width="90" height="90"/><polygon points="1040,70 1095,20 1150,70"/></g><rect y="140" width="1200" height="20" fill="#ffb3d1"/></svg>
+    </section>
+
+    <!-- 2 PASTEL -->
+    <section class="hoja" data-n="Pastel">
+      <div class="dos">
+        <div class="col-txt">
+          <h2 class="script titulo">Tu pastel 💗</h2>
+          <p class="lead" id="pa-msg">Toca cada velita para apagarla mi amorcito 💗. Son 22 🎂</p>
+          <p class="script contador" id="pa-cont">22 velitas encendidas</p>
+          <div id="deseo" class="deseo oculto"><b class="script">Pide un deseo, mi amorcito ✨</b><p>Que este año se cumpla todo lo que sueñas 💗. Feliz cumpleaños número 22 💗</p></div>
+        </div>
+        <div class="col-img">
+          <div class="torta"><div class="velas" id="velas"></div><div class="piso p1"></div><div class="piso p2"></div><div class="plato"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 HABIA UNA VEZ (1) -->
+    <section class="hoja" data-n="Había una vez">
+      <h2 class="script titulo c">Había una vez…</h2>
+      <div class="caps" id="caps-a"></div>
+    </section>
+
+    <!-- 4 HABIA UNA VEZ (2) -->
+    <section class="hoja" data-n="Y después">
+      <h2 class="script titulo c">Y después…</h2>
+      <div class="caps" id="caps-b"></div>
+      <p class="cinta-dias"><span id="c-dias">0</span> días juntos · <small id="c-ymd"></small></p>
+    </section>
+
+    <!-- 5 ALBUM -->
+    <section class="hoja" data-n="Álbum">
+      <h2 class="script titulo c">El álbum real 💗</h2>
+      <p class="lead c">Toca una foto para verla grande</p>
+      <div class="muro" id="polas"></div>
+    </section>
+
+    <!-- 6 VIDEOS -->
+    <section class="hoja" data-n="Videos">
+      <h2 class="script titulo c">Momentos 💗</h2>
+      <div class="cine" id="cine"></div>
+    </section>
+
+    <!-- 7 JARDIN -->
+    <section class="hoja" data-n="Girasoles">
+      <h2 class="script titulo c">El jardín de girasoles 🌻</h2>
+      <p class="lead c">22 girasoles, 22 razones por las que te amo mi amorcito 🌻 · <small id="j-cont">0 de 22 descubiertas</small></p>
+      <div class="jardin" id="grid-j"></div>
+    </section>
+
+    <!-- 8 CARTA -->
+    <section class="hoja" data-n="Carta">
+      <div class="dos carta-p">
+        <div class="col-img"><div class="stk" id="stk-a"></div><button class="sobre" id="sobre" aria-label="Abrir la carta"><span class="sob-sello">♥</span><span class="sob-txt script">Toca para abrir</span></button></div>
+        <div class="col-txt">
+          <article class="papel oculto" id="papel">
+            <h3 class="script" id="c-para"></h3>
+            <div id="c-texto"></div>
+            <p class="frase" id="c-frase"></p>
+            <p class="firma script" id="c-firma"></p>
+          </article>
+          <p class="lead" id="carta-ayuda">Abre la carta mi nini nini 💗💌</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="nav prev" id="prev" aria-label="Página anterior">‹</button>
+  <button class="nav next" id="next" aria-label="Página siguiente">›</button>
+  <nav class="puntos" id="puntos" aria-label="Páginas"></nav>
+</div>
+
+<div id="visor" class="oculto">
+  <button class="v-x" id="v-x" aria-label="Cerrar">✕</button>
+  <button class="v-nav v-prev" id="v-prev">‹</button><button class="v-nav v-next" id="v-next">›</button>
+  <div class="v-centro" id="v-centro"></div>
+  <div class="v-pie"><span id="v-titulo"></span><small id="v-cont"></small></div>
+</div>
+<div id="burbuja" class="oculto"><div class="bur-in"><div class="bur-g" id="bur-g"></div><p id="bur-t"></p><button class="btn chico" id="bur-ok">Cerrar ♡</button></div></div>
+<audio id="musica" loop preload="auto"></audio>
+<script src="js/datos.js?v=2"></script>
+<script src="js/app.js?v=2"></script>
+</body></html>
